@@ -30,29 +30,29 @@ This privacy notice applies to all information collected through our Services (w
 
   
 
-[1\. WHAT INFORMATION DO WE COLLECT?](#infocollect)
+[1\. WHAT INFORMATION DO WE COLLECT?](#1-what-information-do-we-collect)
 
-[2\. HOW DO WE USE YOUR INFORMATION?](#infouse)
+[2\. HOW DO WE USE YOUR INFORMATION?](#2-how-do-we-use-your-information)
 
-[3\. WILL YOUR INFORMATION BE SHARED WITH ANYONE?](#infoshare)
+[3\. WILL YOUR INFORMATION BE SHARED WITH ANYONE?](#3-will-your-information-be-shared-with-anyone)
 
-[4\. HOW DO WE HANDLE YOUR SOCIAL LOGINS?](#sociallogins)
+[4\. HOW DO WE HANDLE YOUR SOCIAL LOGINS?](#4-how-do-we-handle-your-social-logins)
 
-[5\. HOW LONG DO WE KEEP YOUR INFORMATION?](#inforetain)
+[5\. HOW LONG DO WE KEEP YOUR INFORMATION?](#5-how-long-do-we-keep-your-information)
 
-[6\. DO WE COLLECT INFORMATION FROM MINORS?](#infominors)
+[6\. DO WE COLLECT INFORMATION FROM MINORS?](#6-do-we-collect-information-from-minors)
 
-[7\. WHAT ARE YOUR PRIVACY RIGHTS?](#privacyrights)
+[7\. WHAT ARE YOUR PRIVACY RIGHTS?](#7-what-are-your-privacy-rights)
 
-[8\. CONTROLS FOR DO-NOT-TRACK FEATURES](#DNT)
+[8\. CONTROLS FOR DO-NOT-TRACK FEATURES](#8-controls-for-do-not-track-features)
 
-[9\. DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?](#caresidents)
+[9\. DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?](#9-do-california-residents-have-specific-privacy-rights)
 
-[10\. DO WE MAKE UPDATES TO THIS NOTICE?](#policyupdates)
+[10\. DO WE MAKE UPDATES TO THIS NOTICE?](#10-do-we-make-updates-to-this-notice)
 
-[11\. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](#contact)
+[11\. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](#11-how-can-you-contact-us-about-this-notice)
 
-[12\. HOW CAN YOU REVIEW, UPDATE OR DELETE THE DATA WE COLLECT FROM YOU?](#request)
+[12\. HOW CAN YOU REVIEW, UPDATE OR DELETE THE DATA WE COLLECT FROM YOU?](#12-how-can-your-review-update-or-delete-the-data-we-collect-from-you)
 
   
 
