@@ -8,7 +8,7 @@
 
   
 
-## WEBSITE DISCLAIMER
+## BOT DISCLAIMER
 
   
 
