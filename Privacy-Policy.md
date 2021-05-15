@@ -411,7 +411,7 @@ To exercise these rights, you can contact us by email at avatheavian@gmail.com, 
 
   
 
-**10\. DO WE MAKE UPDATES TO THIS NOTICE?** 
+## 10\. DO WE MAKE UPDATES TO THIS NOTICE?
 
 _**In Short: ** Yes, we will update this notice as necessary to stay compliant with relevant laws._
 
@@ -421,7 +421,7 @@ We may update this privacy notice from time to time. The updated version will be
 
   
 
-**11\. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?** 
+## 11\. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
 
   
 
@@ -429,7 +429,7 @@ If you have questions or comments about this notice, you may email us at avathea
 
   
 
-**12\. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?** 
+## 12\. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?
 
   
 
