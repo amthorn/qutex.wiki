@@ -1,12 +1,4 @@
-# PRIVACY NOTICE
-
-  
-
-**Last updated May 15, 2021**
-
-  
-
-  
+# PRIVACY NOTICE  
 
   
 
@@ -14,7 +6,7 @@ Thank you for choosing to be part of our community at Qutex ("**Company**", "**w
 
   
 
-When you and more generally, use any of our services (the "**Services**", which include the ), we appreciate that you are trusting us with your personal information. We take your privacy very seriously. In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it and what rights you have in relation to it. We hope you take some time to read through it carefully, as it is important. If there are any terms in this privacy notice that you do not agree with, please discontinue use of our Services immediately.
+When you and more generally, use any of our services (the "**Services**", which include the bot), we appreciate that you are trusting us with your personal information. We take your privacy very seriously. In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it and what rights you have in relation to it. We hope you take some time to read through it carefully, as it is important. If there are any terms in this privacy notice that you do not agree with, please discontinue use of our Services immediately.
 
   
 
@@ -66,11 +58,11 @@ This privacy notice applies to all information collected through our Services (w
 
   
 
-We collect personal information that you voluntarily provide to us when you express an interest in obtaining information about us or our products and Services, when you participate in activities on the  or otherwise when you contact us.
+We collect personal information that you voluntarily provide to us when you express an interest in obtaining information about us or our products and Services, when you participate in activities on the bot or otherwise when you contact us.
 
   
 
-The personal information that we collect depends on the context of your interactions with us and the , the choices you make and the products and features you use. The personal information we collect may include the following:
+The personal information that we collect depends on the context of your interactions with us and the bot, the choices you make and the products and features you use. The personal information we collect may include the following:
 
   
 
@@ -92,7 +84,7 @@ All personal information that you provide to us must be true, complete and accur
 
   
 
-We automatically collect certain information when you visit, use or navigate the . This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, information about how and when you use our and other technical information. This information is primarily needed to maintain the security and operation of our , and for our internal analytics and reporting purposes.
+We automatically collect certain information when you visit, use or navigate the bot. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, information about how and when you use our and other technical information. This information is primarily needed to maintain the security and operation of our , and for our internal analytics and reporting purposes.
 
   
 
@@ -136,7 +128,7 @@ We use the information we collect or receive:
 
 *   **To manage user accounts.** We may use your information for the purposes of managing our account and keeping it in working order.
 
-*   **Fulfill and manage your orders.** We may use your information to fulfill and manage your orders, payments, returns, and exchanges made through the .
+*   **Fulfill and manage your orders.** We may use your information to fulfill and manage your orders, payments, returns, and exchanges made through the bot.
 
 *   **Administer prize draws and competitions.** We may use your information to administer prize draws and competitions when you elect to participate in our competitions.
 
@@ -195,7 +187,7 @@ We will use the information we receive only for the purposes that are described 
 
   
 
-We will only keep your personal information for as long as it is necessary for the purposes set out in this privacy notice, unless a longer retention period is required or permitted by law (such as tax, accounting or other legal requirements). No purpose in this notice will require us keeping your personal information for longer than \_\_\_\_\_\_\_\_\_\_.
+We will only keep your personal information for as long as it is necessary for the purposes set out in this privacy notice, unless a longer retention period is required or permitted by law (such as tax, accounting or other legal requirements). No purpose in this notice will require us keeping your personal information for longer than 100 years.
 
   
 
@@ -211,7 +203,7 @@ When we have no ongoing legitimate business need to process your personal inform
 
   
 
-We do not knowingly solicit data from or market to children under 18 years of age. By using the , you represent that you are at least 18 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the . If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at avatheavian@gmail.com.
+We do not knowingly solicit data from or market to children under 18 years of age. By using the bot, you represent that you are at least 18 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the bot. If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at avatheavian@gmail.com.
 
   
 
@@ -256,7 +248,7 @@ California Civil Code Section 1798.83, also known as the "Shine The Light" law, 
 
   
 
-If you are under 18 years of age, reside in California, and have a registered account with , you have the right to request removal of unwanted data that you publicly post on the . To request removal of such data, please contact us using the contact information provided below, and include the email address associated with your account and a statement that you reside in California. We will make sure the data is not publicly displayed on the , but please be aware that the data may not be completely or comprehensively removed from all our systems (e.g. backups, etc.).
+If you are under 18 years of age, reside in California, and have a registered account with , you have the right to request removal of unwanted data that you publicly post on the bot. To request removal of such data, please contact us using the contact information provided below, and include the email address associated with your account and a statement that you reside in California. We will make sure the data is not publicly displayed on the bot, but please be aware that the data may not be completely or comprehensively removed from all our systems (e.g. backups, etc.).
 
 **CCPA Privacy Notice**
 
